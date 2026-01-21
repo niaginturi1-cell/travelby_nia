@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travelby - Book Your Hotel</title>
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+
+  <div id="cookies-notification" class="cookies">
+    <p>ჩვენ ვიყენებთ cookies-ებს უკეთესი გამოცდილებისთვის. <button id="accept-cookies">მიღება</button></p>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container">
+      <a href="#" class="logo">Travelby</a>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="#about">ჩვენ შესახებ</a></li>
+          <li><a href="#hotels">სასტუმროები</a></li>
+          <li><a href="#testimonials">შეფასებები</a></li>
+          <li><a href="#blog">ბლოგი</a></li>
+          <li><a href="#contact">კონტაქტი</a></li>
+        </ul>
+      </nav>
+      <div class="burger">
+        <div class="line1"></div>
+        <div class="line2"></div>
+        <div class="line3"></div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="hero" data-aos="fade-up">
+    <div class="container">
+      <h1>აირჩიეთ მოგზაურობა თქვენი სასტუმროს დაჯავშნისთვის</h1>
+      <p>იპოვეთ საუკეთესო შეთავაზებები მთელ მსოფლიოში.</p>
+      <form id="booking-form" class="booking-form">
+        <input type="text" id="location" placeholder="მდებარეობა" required pattern="[A-Za-z\s]{3,}" title="მინიმუმ 3 ასო">
+        <input type="date" id="checkin" required>
+        <input type="date" id="checkout" required>
+        <input type="number" id="guests" placeholder="სტუმრები" min="1" required>
+        <div class="password-field">
+          <input type="password" id="password" placeholder="პაროლი (დემო)" required pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" title="მინიმუმ 8 სიმბოლო, 1 დიდი ასო, 1 პატარა, 1 ციფრი">
+          <button type="button" id="toggle-password">👁️</button>
+        </div>
+        <button type="submit">ძებნა</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="about" class="about" data-aos="fade-right">
+    <div class="container">
+      <h2>მეტი მოგზაურობის შესახებ</h2>
+      <div class="about-grid">
+        <div class="about-item">
+          <img src="https://thumbs.dreamstime.com/b/luxurious-apartment-dubai-bedroom-chic-black-design-panoramic-city-view-large-window-modern-interior-bed-furniture-lamp-385452512.jpg" alt="მოგზაურობა" loading="lazy">
+          <p>აღმოაჩინეთ ახალი ადგილები ჩვენთან ერთად.</p>
+        </div>
+        <div class="about-item">
+          <img src="https://thumbs.dreamstime.com/b/luxury-hotel-bedroom-suite-city-view-teal-decor-modern-design-ai-generated-luxurious-boasts-stunning-accents-furniture-347154535.jpg" alt="გამოცდილება" loading="lazy">
+          <p>უნიკალური გამოცდილება ყველასთვის.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hotels" class="hotels" data-aos="fade-left">
+    <div class="container">
+      <h2>პოპულარული სასტუმროები დაჯავშნისთვის</h2>
+      <div class="hotels-grid">
+        <div class="hotel-card">
+          <img src="https://www.venetianlasvegas.com/adobe/dynamicmedia/deliver/dm-aid--d161a1a7-0f53-4e2b-a89d-a4956148dc64/king-bed-1-1920x1080.jpg?preferwebp=true&quality=64" alt="Deluxe Suite" loading="lazy">
+          <h3>Deluxe Suite</h3>
+          <p>ფასი: $150/ღამე</p>
+          <button>დაჯავშნა</button>
+        </div>
+        <div class="hotel-card">
+          <img src="https://thumbs.dreamstime.com/b/spacious-bedroom-city-view-window-modern-interior-design-king-size-bed-hotel-room-elegant-furniture-chandelier-404268848.jpg" alt="City View Room" loading="lazy">
+          <h3>City View</h3>
+          <p>ფასი: $170/ღამე</p>
+          <button>დაჯავშნა</button>
+        </div>
+        <div class="hotel-card">
+          <img src="https://thumbs.dreamstime.com/b/luxury-hotel-room-interior-king-size-bed-velvet-armchairs-contemporary-writing-desk-city-skyline-view-design-comfortable-stay-384822383.jpg" alt="Elegant Room" loading="lazy">
+          <h3>Elegant Stay</h3>
+          <p>ფასი: $200/ღამე</p>
+          <button>დაჯავშნა</button>
+        </div>
+        <div class="hotel-card">
+          <img src="https://thumbs.dreamstime.com/b/luxury-hotel-room-city-view-luxurious-king-size-bed-elegant-decor-breathtaking-skyline-designed-modern-336558701.jpg" alt="Skyline Suite" loading="lazy">
+          <h3>Skyline Suite</h3>
+          <p>ფასი: $220/ღამე</p>
+          <button>დაჯავშნა</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" data-aos="zoom-in">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat"><h3>5000+</h3><p>სასტუმრო</p></div>
+        <div class="stat"><h3>4800+</h3><p>ბედნიერი კლიენტი</p></div>
+        <div class="stat"><h3>30+</h3><p>ქვეყანა</p></div>
+        <div class="stat"><h3>8000+</h3><p>ოთახი</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="testimonials" data-aos="fade-up">
+  <div class="container">
+    <h2>რას ამბობენ ჩვენი სტუმრები?</h2>
+    <div class="testimonials-grid">
+      
+      <div class="testimonial">
+        <img src="307970274_8273489186025104_1128598478211620154_n.jpg" 
+             alt="ქრისტინა მაკალათია" loading="lazy">
+        <p>"Travelby-მ ჩემი ოცნების დასვენება რეალობად აქცია! მადლობელი ვარ."</p>
+        <strong>
+          ქრისტინა მაკალათია</strong>
+      </div>
+
+    
+      <div class="testimonial">
+        <img src="565206412_25004600912509708_2471499390450411660_n.jpg" 
+             alt="ალექსანდრე ჩახვაძე" loading="lazy">
+        <p>"სწრაფი და მარტივი დაჯავშნა, შესანიშნავი არჩევანი სასტუმროებში. რეკომენდაცია 100%!"</p>
+        <strong>ალექსანდრე ჩახვაძე</strong>
+      </div>
+
+      
+      <div class="testimonial">
+        <img src="537400753_10223827428392343_8176148334580541424_n.jpg" 
+             alt="მხეილ სამხარაძე" loading="lazy">
+        <p>"კარგი ფასები და პროფესიონალური მომსახურება. აუცილებლად კიდევ გამოვიყენებ."</p>
+        <strong>მხეილ სამხარაძე</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <footer id="contact" class="footer">
+    <div class="container">
+      <a href="#" class="logo">Travelby</a>
+      <p>© 2026 Travelby. ყველა უფლება დაცულია.</p>
+      <form id="newsletter-form">
+        <input type="email" placeholder="თქვენი ელ.ფოსტა" required>
+        <button type="submit">გამოწერა</button>
+      </form>
+    </div>
+  </footer>
+
+  <button id="scroll-top" class="scroll-top">↑</button>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000 });
+
+    const burger = document.querySelector('.burger');
+    const nav = document.querySelector('.nav');
+    burger.addEventListener('click', () => {
+      burger.classList.toggle('active');
+      nav.classList.toggle('active');
+    });
+
+    window.addEventListener('scroll', () => {
+      document.getElementById('header').classList.toggle('scrolled', window.scrollY > 50);
+      document.getElementById('scroll-top').style.display = window.scrollY > 200 ? 'block' : 'none';
+    });
+
+    document.getElementById('scroll-top').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    const form = document.getElementById('booking-form');
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const fields = ['location', 'checkin', 'checkout', 'guests', 'password'];
+      let valid = true;
+      fields.forEach(id => {
+        const input = document.getElementById(id);
+        if (!input.checkValidity()) {
+          valid = false;
+          input.style.border = '2px solid red';
+        } else {
+          input.style.border = '';
+        }
+      });
+      if (valid) alert('ფორმა წარმატებით გაიგზავნა!');
+    });
+
+    document.getElementById('toggle-password').addEventListener('click', () => {
+      const pass = document.getElementById('password');
+      const type = pass.type === 'password' ? 'text' : 'password';
+      pass.type = type;
+      document.getElementById('toggle-password').textContent = type === 'password' ? '👁️' : '🙈';
+    });
+
+    const cookiesNotif = document.getElementById('cookies-notification');
+    const acceptBtn = document.getElementById('accept-cookies');
+    if (localStorage.getItem('cookiesAccepted') !== 'true') {
+      cookiesNotif.style.display = 'block';
+    }
+    acceptBtn.addEventListener('click', () => {
+      localStorage.setItem('cookiesAccepted', 'true');
+      cookiesNotif.style.display = 'none';
+    });
+  </script>
+</body>
+</html>
